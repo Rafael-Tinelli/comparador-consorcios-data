@@ -1,11 +1,11 @@
 {
   "schema": "source-state.v1",
   "source": "bc_cadastro_admins",
-  "last_checked_at": "2026-11-28T17:02:18+00:00",
+  "last_checked_at": "2026-11-29T17:01:12+00:00",
   "last_check_status": "success",
-  "last_successful_check_at": "2026-11-28T17:02:18+00:00",
+  "last_successful_check_at": "2026-11-29T17:01:12+00:00",
   "last_changed_at": "2026-11-28T17:02:18+00:00",
-  "changed_on_last_success": true,
+  "changed_on_last_success": false,
   "mode_used": "odata-csv",
   "content_sha256": "6c00dab6d6165cc0ecd80b97eec3e0d5709f7c20ab59e8966ce7a25cfd67b855",
   "competence": {
