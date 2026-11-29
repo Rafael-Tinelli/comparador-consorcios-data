@@ -164,11 +164,11 @@
   "source_status": {
     "bc_cadastro_admins": {
       "role": "cadastro atual de administradoras",
-      "last_checked_at": "2026-11-28T17:02:18+00:00",
+      "last_checked_at": "2026-11-29T17:01:12+00:00",
       "last_check_status": "success",
-      "last_successful_check_at": "2026-11-28T17:02:18+00:00",
+      "last_successful_check_at": "2026-11-29T17:01:12+00:00",
       "last_changed_at": "2026-11-28T17:02:18+00:00",
-      "changed_on_last_success": true,
+      "changed_on_last_success": false,
       "mode_used": "odata-csv",
       "content_sha256": "6c00dab6d6165cc0ecd80b97eec3e0d5709f7c20ab59e8966ce7a25cfd67b855",
       "competence": {
@@ -180,9 +180,9 @@
     },
     "bc_filiais": {
       "role": "presença cadastral de filiais",
-      "last_checked_at": "2026-11-28T20:17:30+00:00",
+      "last_checked_at": "2026-11-29T20:40:40+00:00",
       "last_check_status": "success",
-      "last_successful_check_at": "2026-11-28T20:17:30+00:00",
+      "last_successful_check_at": "2026-11-29T20:40:40+00:00",
       "last_changed_at": "2026-11-27T21:26:47+00:00",
       "changed_on_last_success": false,
       "mode_used": "odata-csv",
@@ -240,12 +240,12 @@
     "all_required_states_present": true,
     "source_state_matches_consumed_bytes": true,
     "degraded_sources": [],
-    "source_state_sha256": "3594c8c34e24c2561b188d0045b9dca1c797ce4f77fbf8750b4e592617e9a196"
+    "source_state_sha256": "0e62858ee838a7ce52878cb75ba76584799d4b7780cd9634b1b126ebac9a8ce2"
   },
   "backend_release": {
     "contract": "comparador-v2-release.v2",
     "publication_eligible": true,
     "publication_note": "Release V2 data-only. Uma falha de consulta não apaga o último conteúdo aprovado; ela é exposta em source_status. A publicação é bloqueada se faltar estado persistente, último sucesso, competência explícita ou se o hash persistido não corresponder exatamente aos bytes consumidos pelo build. SEO editorial pertence ao frontend/site.",
-    "release_fingerprint": "a7951adebbdc61b49080c9260eaa356ea684065a984a3f0819c3cfc42c937339"
+    "release_fingerprint": "0a845114d42c1b3c0dcbe5b5ed8abdb8f69b70e43576a2e245e3b15b105a31db"
   }
 }
