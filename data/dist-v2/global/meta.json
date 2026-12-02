@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T03:25:27+00:00",
+  "generated_at": "2026-12-02T11:29:42+00:00",
   "pipeline_version": "4.3.0",
-  "source_fingerprint": "f37afdd99f07acd5bc78c3122d748b7b00d337bbb78ac1dc279fb06502660fc6",
+  "source_fingerprint": "71dec188a71fc629bfa010d663d1b6b7f62d264114be2657ba3e73b3d68bac98",
   "methodology_version": "2.1.0",
   "methodology_sha256": "ca5221e37b2fbecbcea9a2c591dbf8950a03763e280208181835559aed16dcb9",
   "contracts": {
@@ -117,37 +117,37 @@
     "global": [
       {
         "file": "instituicoes.json",
-        "sha256": "234455ba4110e1ed050ba68ed9427c86d0381f676397a32db38d716656aaea41",
+        "sha256": "ebd25a916c966ba3e15f64b232b6d88ecd3a8b510638068940d3779f66081af1",
         "size_bytes": 49387
       },
       {
         "file": "administradoras.json",
-        "sha256": "1cb0003e56b7427fc08e1bb49c0769b9c7ad4dcfac72b9155d5436b32672d0d4",
+        "sha256": "df8686b8afd40d9a6b7759cae4815c00cd8f1fa0ada2a8405d02f6560f15bdb7",
         "size_bytes": 2364427
       },
       {
         "file": "produtos.json",
-        "sha256": "4eb8e6a8cdc3f7d239cdc5d5db3b909260fef2e37c4c1c7eeadb2210922cec88",
+        "sha256": "2e9127c980e53c166d296475babd9f72a537b3c9f386e653c4706694f90a58fb",
         "size_bytes": 304586
       },
       {
         "file": "rankings.json",
-        "sha256": "ea91d1f31138b76d6cad562ef0d6febf4f7a7734ae7b17323570bf5ca969c922",
+        "sha256": "534e9b63bcbc1c722a05a9659fd688cff6f942d91746c76881e4f41ecd6ebabe",
         "size_bytes": 44140
       },
       {
         "file": "segmentos.json",
-        "sha256": "298419435fc1f611a67bf8f607d2346ed7b4f57e6e792ae57d439d1265a346c7",
+        "sha256": "d35d06c3ed992eba66dc3c29629c725ce1f001049d66a7c350afa2209e4b06e2",
         "size_bytes": 17941
       },
       {
         "file": "comparacoes.json",
-        "sha256": "4f412d27209c797d127b98515952f168156e796231c79c41b3a5e73d4d140b76",
+        "sha256": "3110db66a3559bc2b93afd4fca8035b16418212e0783644796fbb7616561530c",
         "size_bytes": 1832315
       },
       {
         "file": "ofertas.json",
-        "sha256": "51deac62b158930edfb15529f00da8e4adb597e23303bb7008565c0fc7397861",
+        "sha256": "177560820439e1b70d70b55f19c9a2924884cf4c433bd0f3f6935db877d450be",
         "size_bytes": 246
       }
     ],
@@ -164,24 +164,24 @@
   "source_status": {
     "bc_cadastro_admins": {
       "role": "cadastro atual de administradoras",
-      "last_checked_at": "2026-11-30T21:32:52+00:00",
+      "last_checked_at": "2026-12-02T05:57:34+00:00",
       "last_check_status": "success",
-      "last_successful_check_at": "2026-11-30T21:32:52+00:00",
-      "last_changed_at": "2026-11-30T21:32:52+00:00",
+      "last_successful_check_at": "2026-12-02T05:57:34+00:00",
+      "last_changed_at": "2026-12-02T05:57:34+00:00",
       "changed_on_last_success": true,
       "mode_used": "odata-csv",
-      "content_sha256": "c78576d2d4ed3dc64dd736db98ec66fec5a0113afb18cb7ea8dd14fe39812332",
+      "content_sha256": "800263ec98ea6f58df13047bd60c3f25b4f4e500b51cc3b733900ce473a1396a",
       "competence": {
         "kind": "not_applicable",
         "value": null
       },
-      "snapshot_collected_at": "2026-11-30T21:32:52+00:00",
+      "snapshot_collected_at": "2026-12-02T05:57:34+00:00",
       "last_error": null
     },
     "bc_filiais": {
       "role": "presença cadastral de filiais",
-      "last_checked_at": "2026-12-01T02:31:20+00:00",
-      "last_check_status": "success",
+      "last_checked_at": "2026-12-02T10:58:57+00:00",
+      "last_check_status": "failure",
       "last_successful_check_at": "2026-12-01T02:31:20+00:00",
       "last_changed_at": "2026-12-01T02:31:20+00:00",
       "changed_on_last_success": true,
@@ -192,7 +192,7 @@
         "value": "2026-11-29"
       },
       "snapshot_collected_at": "2026-12-01T02:31:20+00:00",
-      "last_error": null
+      "last_error": "collector_outcome=failure"
     },
     "bc_consorciobd": {
       "role": "operação mensal consolidada por segmento",
@@ -239,13 +239,15 @@
     },
     "all_required_states_present": true,
     "source_state_matches_consumed_bytes": true,
-    "degraded_sources": [],
-    "source_state_sha256": "4cb6d1880ef5a08c5601ec1d4e1fc1e61b887655e742ad9335a2f8674fabdf31"
+    "degraded_sources": [
+      "bc_filiais"
+    ],
+    "source_state_sha256": "438411c2fa4f6f1f52b1afc8847e9538ea7d25a9f9f7d9bbed692fcd071384ea"
   },
   "backend_release": {
     "contract": "comparador-v2-release.v2",
     "publication_eligible": true,
     "publication_note": "Release V2 data-only. Uma falha de consulta não apaga o último conteúdo aprovado; ela é exposta em source_status. A publicação é bloqueada se faltar estado persistente, último sucesso, competência explícita ou se o hash persistido não corresponder exatamente aos bytes consumidos pelo build. SEO editorial pertence ao frontend/site.",
-    "release_fingerprint": "934499afe057e6427c395318835bf861670106cc417a443e404d92687b4f547e"
+    "release_fingerprint": "26ed1b5213fd8c55912f2223056a0e41b943a81f089a8d03cea9accdd881e5a6"
   }
 }
