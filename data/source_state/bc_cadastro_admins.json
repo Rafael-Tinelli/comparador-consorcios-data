@@ -1,18 +1,18 @@
 {
   "schema": "source-state.v1",
   "source": "bc_cadastro_admins",
-  "last_checked_at": "2026-12-02T05:57:34+00:00",
+  "last_checked_at": "2026-12-03T10:25:48+00:00",
   "last_check_status": "success",
-  "last_successful_check_at": "2026-12-02T05:57:34+00:00",
-  "last_changed_at": "2026-12-02T05:57:34+00:00",
+  "last_successful_check_at": "2026-12-03T10:25:48+00:00",
+  "last_changed_at": "2026-12-03T10:25:48+00:00",
   "changed_on_last_success": true,
   "mode_used": "odata-csv",
-  "content_sha256": "800263ec98ea6f58df13047bd60c3f25b4f4e500b51cc3b733900ce473a1396a",
+  "content_sha256": "dd0d1b38a64c1afa3733ddddacaadbbaacff6359428bcd0f385c465c917a8069",
   "competence": {
     "kind": "not_applicable",
     "value": null
   },
-  "snapshot_collected_at": "2026-12-02T05:57:34+00:00",
+  "snapshot_collected_at": "2026-12-03T10:25:48+00:00",
   "last_error": null,
   "provenance": {
     "runtime_file": "data/runtime/bc_cadastro_admins.json",
@@ -22,7 +22,7 @@
   },
   "runtime_summary": {
     "record_count": 130,
-    "raw_hash": "32f0828382ca037fbc55b87688b944e9755926fe23521dda54defafd40e7ce95",
-    "stage_items_hash": "3592b856350601f058b2e2097889338e3f7f8b01aa513e9fe367b45496f011e5"
+    "raw_hash": "77d966bc8c9c59ed4f50c0420ef753c94988815aaad6a684ab14d1d9adc9cdc7",
+    "stage_items_hash": "9cac2edaaea616a5513da69a7d3ff75e5d6ed49fd357abfbf46b00ed6e0524db"
   }
 }
