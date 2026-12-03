@@ -1,19 +1,19 @@
 {
   "schema": "source-state.v1",
   "source": "bc_filiais",
-  "last_checked_at": "2026-12-02T10:58:57+00:00",
-  "last_check_status": "failure",
-  "last_successful_check_at": "2026-12-01T02:31:20+00:00",
-  "last_changed_at": "2026-12-01T02:31:20+00:00",
+  "last_checked_at": "2026-12-03T15:07:08+00:00",
+  "last_check_status": "success",
+  "last_successful_check_at": "2026-12-03T15:07:08+00:00",
+  "last_changed_at": "2026-12-03T15:07:08+00:00",
   "changed_on_last_success": true,
   "mode_used": "odata-csv",
-  "content_sha256": "a545fad95eaf568aa6bbb351ddfd3692a76ca69a0edb3af049d6d43ef32ae3d7",
+  "content_sha256": "9e383bad71399964709d4674ed049e4915812bcc32ba4ef83a1c37c5d734636d",
   "competence": {
     "kind": "position_date",
-    "value": "2026-11-29"
+    "value": "2026-12-02"
   },
-  "snapshot_collected_at": "2026-12-01T02:31:20+00:00",
-  "last_error": "collector_outcome=failure",
+  "snapshot_collected_at": "2026-12-03T15:07:08+00:00",
+  "last_error": null,
   "provenance": {
     "runtime_file": "data/runtime/bc_filiais.json",
     "snapshot_file": "data/raw/bc/filiais/latest.json",
@@ -22,7 +22,7 @@
   },
   "runtime_summary": {
     "record_count": 310,
-    "raw_hash": "5cd5518faca827578d29225cdebcfb4e3a26c0f9b2d0ccb62ab9c5cc5ed4b98b",
-    "stage_items_hash": "0c969acc8c6146ce3818df47b2f889f88fce36722dd8d371c61d82a3604cd1db"
+    "raw_hash": "b0584992e5b212fe728b69d291da41b7e20f36d3c4362a931bc50af1089d0222",
+    "stage_items_hash": "79b1be0507e97b5a26f9df5afd132507564f9dfb4e9a95f2ad47cd1aa6e246b5"
   }
 }
